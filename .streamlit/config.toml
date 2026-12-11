@@ -1,0 +1,45 @@
+# Acies Global colours: Yellow #ffd966 · Grey #252525 · Dot Red #980000
+# Both a light and a dark theme are defined, so the app follows each person's
+# device setting (they can also switch in the app's ⋮ menu → Settings).
+
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "0.75rem"
+buttonRadius = "full"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#980000"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f5f1"
+textColor = "#252525"
+linkColor = "#980000"
+borderColor = "#e3e1db"
+
+[theme.light.sidebar]
+backgroundColor = "#252525"
+secondaryBackgroundColor = "#333333"
+textColor = "#f4f4f2"
+primaryColor = "#980000"
+borderColor = "#3d3d3d"
+linkColor = "#ffd966"
+
+[theme.dark]
+primaryColor = "#d64545"
+backgroundColor = "#151515"
+secondaryBackgroundColor = "#1f1f1f"
+textColor = "#f2f2f0"
+linkColor = "#ffd966"
+borderColor = "#343434"
+
+[theme.dark.sidebar]
+backgroundColor = "#0c0c0c"
+secondaryBackgroundColor = "#1c1c1c"
+textColor = "#f2f2f0"
+primaryColor = "#d64545"
+borderColor = "#2a2a2a"
+linkColor = "#ffd966"
+
+[server]
+headless = true
